@@ -1,0 +1,25 @@
+{
+  "name": "dsh-sound-on-complete",
+  "version": "1.0.0",
+  "description": "Plays a sound when a DeepSeek Harness session fully completes (main agent and subagents).",
+  "license": "MIT",
+  "type": "module",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": ["index.js", "client.js", "cordis.patch.yml", "locale/*.json", "README.md", "icon.svg"],
+  "dependencies": {
+    "@deepseek-ai/schemastery": "3.19.0"
+  },
+  "dsh": {
+    "bundle": { "patch": "./cordis.patch.yml" },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": ["@deepseek-ai/dsh-client-ui-session", "@deepseek-ai/dsh-client-ui-settings"]
+    }
+  }
+}
