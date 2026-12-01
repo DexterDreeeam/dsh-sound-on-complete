@@ -2,8 +2,19 @@
   "name": "dsh-sound-on-complete",
   "version": "1.0.0",
   "description": "Plays a sound when a DeepSeek Harness session fully completes (main agent and subagents).",
+  "keywords": ["deepseek-harness", "dsh", "plugin", "sound", "notification", "audio"],
   "license": "MIT",
+  "author": "DexterDreeeam",
   "type": "module",
+  "engines": {
+    "dsh": ">=0.2.1-0 <0.3.0-0",
+    "node": ">=20"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/DexterDreeeam/dsh-sound-on-complete.git"
+  },
+  "homepage": "https://github.com/DexterDreeeam/dsh-sound-on-complete#readme",
   "exports": {
     ".": "./index.js",
     "./client": "./client.js",
