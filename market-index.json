@@ -1,0 +1,32 @@
+{
+  "format": 1,
+  "title": { "en": "DexterDreeeam DSH plugins", "zh": "DexterDreeeam 的 DSH 插件" },
+  "description": { "en": "DSH plugins published by DexterDreeeam." },
+  "metadata": {},
+  "plugins": [
+    {
+      "name": "dsh-sound-on-complete",
+      "title": { "en": "Sound on complete", "zh": "完成音效提醒" },
+      "description": {
+        "en": "Plays a sound when a session fully completes (main agent and subagents).",
+        "zh": "当会话（含子 agent）全部完成时播放提示音。"
+      },
+      "author": "DexterDreeeam",
+      "homepage": "https://github.com/DexterDreeeam/dsh-sound-on-complete",
+      "repository": { "url": "https://github.com/DexterDreeeam/dsh-sound-on-complete" },
+      "metadata": { "keywords": ["sound", "audio", "notification", "complete", "chime"] },
+      "versions": [
+        {
+          "version": "1.0.0",
+          "publishTimestamp": 1796110464,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/DexterDreeeam/dsh-sound-on-complete",
+            "commit": "a0371956720e127a8ae5e55e0b61d471418f6e55"
+          },
+          "engines": { "dsh": ">=0.2.1-0 <0.3.0-0" }
+        }
+      ]
+    }
+  ]
+}
